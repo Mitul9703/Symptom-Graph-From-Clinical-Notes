@@ -1,3 +1,19 @@
+# Project data / MIMIC
+data/
+*.csv
+*.csv.gz
+*.gz
+*.zip
+*.parquet
+*.feather
+*.xlsx
+
+# Current local files
+discharge*
+discharge_detail*
+radiology*
+radiology_detail*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
