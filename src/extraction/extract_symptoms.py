@@ -1,5 +1,6 @@
 import os
 import subprocess
+import re
 
 from pathlib import Path
 
@@ -98,6 +99,79 @@ def extract_symptoms(metamap_output: str) -> list[dict]:
     symptoms.sort(key=lambda x: x['score'], reverse=True)
     
     return symptoms
+
+
+def is_negated(text: str, concept_text: str, context_window: int = 30) -> bool:
+    """
+    Check if a concept mention is negated based on negation markers in surrounding text.
+    
+    Args:
+        text: Full clinical text
+        concept_text: The concept text to check
+        context_window: Number of words before concept to check for negation markers
+        
+    Returns:
+        True if concept appears to be negated, False otherwise
+    """
+    negation_markers = [
+        r'\bdenies\b',
+        r'\bno\b',
+        r'\bnot\b',
+        r'\brules? out\b',
+        r'\bnegative for\b',
+        r'\bwithout\b',
+        r'\bfree of\b',
+        r'\babsent\b',
+    ]
+    
+    # Find the concept in text (case-insensitive)
+    pattern = re.escape(concept_text)
+    matches = list(re.finditer(pattern, text, re.IGNORECASE))
+    
+    if not matches:
+        return False
+    
+    # Check the first match
+    match = matches[0]
+    start_pos = max(0, match.start() - context_window * 6)  # ~6 chars per word
+    context_before = text[start_pos:match.start()].lower()
+    
+    # Check if any negation marker appears in the context before the concept
+    for marker in negation_markers:
+        if re.search(marker, context_before):
+            return True
+    
+    return False
+
+
+def filter_symptom_semantic_types(symptoms: list[dict], 
+                                  allowed_types: list[str] = None) -> list[dict]:
+    """
+    Filter symptoms to keep only specified semantic types.
+    
+    Args:
+        symptoms: List of symptom dicts with 'semantic_types' field
+        allowed_types: List of semantic type codes to keep (e.g., ['[sosy]', '[menp]'])
+                      If None, keeps all Sign/Symptom and Mental/Behavioral types
+        
+    Returns:
+        Filtered list of symptoms
+    """
+    if allowed_types is None:
+        # Default: keep Sign or Symptom [sosy] and Mental or Behavioral [menp]
+        allowed_types = ['[sosy]', '[menp]']
+    
+    filtered = []
+    for symptom in symptoms:
+        sem_types = symptom.get('semantic_types', '')
+        if not sem_types:
+            continue
+        
+        # Check if any allowed type is in the semantic types string
+        if any(sem_type in sem_types for sem_type in allowed_types):
+            filtered.append(symptom)
+    
+    return filtered
 
 """Test the MetaMap function with a sample text."""
 if __name__ == "__main__":
