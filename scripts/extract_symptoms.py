@@ -8,9 +8,10 @@ import sys
 # Add parent directory to path so imports work
 sys.path.insert(0, str(os.path.dirname(os.path.dirname(__file__))))
 
-# Set MetaMap paths
-os.environ["METAMAP_PATH"] = r"C:\Users\advait\metamap\public_mm_lite\metamaplite.bat"
-os.environ["METAMAP_INDEX_PATH"] = r"C:\Users\advait\metamap\public_mm_lite\data\ivf\2022AA\USAbase"
+# MetaMap paths must be set as environment variables
+# Before running this script, set:
+#   $env:METAMAP_PATH="<path-to-metamaplite>"
+#   $env:METAMAP_INDEX_PATH="<path-to-umls-index>"
 
 # Run the extraction module
 from src.extraction.extract_symptoms import (
