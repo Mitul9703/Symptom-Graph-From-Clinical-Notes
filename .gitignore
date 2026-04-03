@@ -5,6 +5,9 @@
 # Ignore ONLY raw dataset files
 data/raw/
 
+# Ignore software folder (contains large MetaMap dependencies)
+software_folder/
+
 # =========================
 # Python cache / compiled
 # =========================
