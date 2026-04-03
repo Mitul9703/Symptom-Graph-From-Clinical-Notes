@@ -6,33 +6,54 @@ Phase 1 extracts medical symptoms from MIMIC-IV discharge notes using MetaMapLit
 ## Setup
 
 ### Prerequisites
-- MetaMapLite installed and working
-- UMLS index accessible
 - MIMIC-IV discharge notes in: `data/raw/discharge.csv`
 
-### Environment Variables (Required)
-**You MUST set these before running any script:**
+### Installation (One-time setup per developer)
 
+1. **Create the software folder structure:**
+   ```
+   sml-proj/
+   └── software_folder/
+       └── metamap/
+           └── public_mm_lite/    # Extract MetaMap here
+               ├── metamaplite.bat (Windows) or metamaplite (Linux/Mac)
+               ├── data/
+               └── ...
+   ```
+
+2. **Place MetaMapLite:**
+   - Download MetaMapLite (public_mm_lite)
+   - Extract it to: `software_folder/metamap/public_mm_lite/`
+   - Ensure UMLS index is included: `software_folder/metamap/public_mm_lite/data/ivf/2022AA/USAbase/`
+
+3. **That's it!** 
+   - No environment variables to set
+   - Scripts automatically find MetaMap using relative paths
+   - Works for all team members with their own local setup
+
+## Quick Start
+
+**1. Set up the software folder (one-time):**
 ```powershell
-$env:METAMAP_PATH="<path-to-metamaplite-executable>"
-$env:METAMAP_INDEX_PATH="<path-to-umls-index>"
+# Create and extract MetaMap here:
+# software_folder/metamap/public_mm_lite/
 ```
 
-**Example (Windows):**
+**2. Test that everything works (processes 5 notes):**
 ```powershell
-$env:METAMAP_PATH="C:\tools\metamap\public_mm_lite\metamaplite.bat"
-$env:METAMAP_INDEX_PATH="C:\tools\metamap\public_mm_lite\data\ivf\2022AA\USAbase"
-python scripts/extract_symptoms.py
+python scripts/test_batch_extract.py
 ```
+Output: `results/symptoms_extract.csv`
 
-**Example (Linux/Mac):**
-```bash
-export METAMAP_PATH="/usr/local/metamap/public_mm_lite/metamaplite"
-export METAMAP_INDEX_PATH="/usr/local/metamap/public_mm_lite/data/ivf\2022AA\USAbase"
-python scripts/extract_symptoms.py
+**3. Process all discharge notes:**
+```powershell
+python scripts/batch_extract_symptoms.py
 ```
+Output: `results/extracted_symptoms.csv`
 
 ## Scripts
+
+All scripts automatically find MetaMapLite using relative paths - **no environment variables needed!**
 
 ### 1. Single Note Extraction (Testing)
 ```powershell
@@ -46,38 +67,49 @@ python scripts/extract_symptoms.py
 ```powershell
 python scripts/test_batch_extract.py
 ```
-- Processes 5 notes to verify batch pipeline
-- Fast (few minutes)
-- **Use for:** before running full batch extraction
+- Quick test of the full pipeline
+- Creates `results/symptoms_extract.csv` (overwritten each run)
+- Displays grouped output: symptoms and CUIs per note
+- **Use for:** verify setup before running full batch
 
 ### 3. Full Batch Processing (All notes)
 ```powershell
 python scripts/batch_extract_symptoms.py
 ```
-- Processes ALL discharge notes from MIMIC-IV
+- Processes ALL discharge notes
 - Saves to: `results/extracted_symptoms.csv`
 - **Runtime:** Several hours (MetaMapLite is slow)
-- **Use for:** Phase 1 completion
 
 ## Output Format
 
-CSV file: `results/extracted_symptoms.csv`
+### CSV Files
+
+**`results/symptoms_extract.csv`** (from test_batch_extract.py - temporary, overwrites each run)
 
 | Column | Description |
 |--------|-------------|
 | `note_id` | Unique discharge note identifier |
-| `concept_name` | Standardized medical concept (e.g., "Pain") |
-| `cui` | UMLS Concept Unique Identifier (e.g., "C0030193") |
-| `score` | MetaMapLite confidence score (higher = more confident) |
-| `semantic_types` | Semantic category: [sosy] = Sign/Symptom, [menp] = Mental/Behavioral |
+| `subject_id` | Patient identifier from discharge.csv |
+| `symptoms` | List of symptom concept names for this note |
+| `cui` | List of corresponding UMLS Concept Unique Identifiers |
 
-Example first few rows:
+Example:
 ```
-note_id,concept_name,cui,score,semantic_types
-10000032-DS-21,Pain,C0030193,16.58,[sosy]
-10000032-DS-21,Dyspnea,C0013404,16.11,[sosy]
-10000032-DS-21,Wheezing,C0043144,10.13,[sosy]
+note_id,subject_id,symptoms,cui
+10000032-DS-21,10000032,"['Pain', 'Dyspnea', 'Wheezing', 'Abdominal Pain']","['C0030193', 'C0013404', 'C0043144', 'C0000737']"
+10000032-DS-22,10000032,"['Pain', 'Wheezing', 'Dyspnea', 'Abdominal Pain']","['C0030193', 'C0043144', 'C0013404', 'C0000737']"
 ```
+
+**`results/extracted_symptoms.csv`** (from batch_extract_symptoms.py - final output with all notes)
+
+- Same format as above but contains all discharge notes
+- Output shows one row per note with all extracted symptoms grouped as lists
+
+### CSV Format Details
+- **symptoms column:** Python list format containing concept names
+- **cui column:** Python list format containing UMLS identifiers
+- Each symptom is paired with its corresponding CUI (same index)
+- Lists maintain order: symptoms[0] corresponds to cui[0], symptoms[1] to cui[1], etc.
 
 ## Filtering Applied
 
@@ -132,13 +164,24 @@ Phase 2 will use `results/extracted_symptoms.csv` to:
 
 ## Troubleshooting
 
-**Error: "MetaMap paths not set"**
-- Make sure you set METAMAP_PATH and METAMAP_INDEX_PATH before running the script
-- Check the examples in the Setup section above
+**Error: "FileNotFoundError: The directory name is invalid"**
+- Verify `software_folder/metamap/public_mm_lite/` exists in the project root
+- Check that `data/ivf/2022AA/USAbase/` UMLS index is present
+- Ensure you're running scripts from the project root directory
 
 **Error: "FileNotFoundError: Could not find file: data/raw/discharge.csv"**
-- Ensure MIMIC-IV discharge.csv is in the data/raw/ directory
+- Make sure MIMIC-IV discharge.csv is in the `data/raw/` directory
+- Ensure you're running scripts from the project root
+
+**Error: MetaMap command not found or won't execute**
+- On Windows: Verify `metamaplite.bat` exists in `software_folder/metamap/public_mm_lite/`
+- On Linux/Mac: Verify `metamaplite` executable exists and has execute permissions: 
+  ```bash
+  chmod +x software_folder/metamap/public_mm_lite/metamaplite
+  ```
+- Ensure Java is installed and accessible
 
 **Script is very slow**
 - MetaMapLite processing is inherently slow (~1-2 seconds per note)
-- Use test_batch_extract.py to estimate runtime before running full batch
+- Test with `python scripts/test_batch_extract.py` (processes 5 notes) before running full batch
+- Full batch can take several hours depending on number of notes
