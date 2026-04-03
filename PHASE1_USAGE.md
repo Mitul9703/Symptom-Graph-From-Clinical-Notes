@@ -35,7 +35,7 @@ Phase 1 extracts medical symptoms from MIMIC-IV discharge notes using MetaMapLit
 
 **1. Set up the software folder (one-time):**
 ```powershell
-# Create and extract MetaMap here:
+# Create  a folder named software_folder in root and extract MetaMap here:
 # software_folder/metamap/public_mm_lite/
 ```
 
