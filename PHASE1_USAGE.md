@@ -6,11 +6,34 @@ Phase 1 extracts medical symptoms from MIMIC-IV discharge notes using MetaMapLit
 ## Setup
 
 ### Prerequisites
+- Python 3.8+
+- Java Development Kit (JDK) 8 or higher (required for MetaMapLite)
 - MIMIC-IV discharge notes in: `data/raw/discharge.csv`
 
 ### Installation (One-time setup per developer)
 
-1. **Create the software folder structure:**
+1. **Install Java (if not already installed):**
+   
+   **Windows:** Download from https://www.oracle.com/java/technologies/downloads/
+   
+   **Linux:**
+   ```bash
+   sudo apt-get install default-jdk
+   ```
+   
+   **Mac:**
+   ```bash
+   brew install openjdk
+   ```
+   
+   Verify: `java -version`
+
+2. **Install Python dependencies:**
+   ```powershell
+   pip install -r requirements.txt
+   ```
+
+3. **Create the software folder structure:**
    ```
    sml-proj/
    └── software_folder/
@@ -21,12 +44,12 @@ Phase 1 extracts medical symptoms from MIMIC-IV discharge notes using MetaMapLit
                └── ...
    ```
 
-2. **Place MetaMapLite:**
+4. **Place MetaMapLite:**
    - Download MetaMapLite (public_mm_lite)
    - Extract it to: `software_folder/metamap/public_mm_lite/`
    - Ensure UMLS index is included: `software_folder/metamap/public_mm_lite/data/ivf/2022AA/USAbase/`
 
-3. **That's it!** 
+5. **That's it!** 
    - No environment variables to set
    - Scripts automatically find MetaMap using relative paths
    - Works for all team members with their own local setup
