@@ -52,7 +52,7 @@ def run_metamap(text: str) -> str:
         text=True,
         capture_output=True,
         cwd=str(metamap_dir),
-        shell=True
+        shell=False
     )
 
     if result.returncode != 0:
