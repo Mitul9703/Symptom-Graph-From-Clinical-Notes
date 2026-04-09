@@ -1,5 +1,0 @@
-NoteID,SubjectID,Symptoms,SymptomID
-N1,101,"['Pain', 'Nausea', 'Vomiting']","['C0030193', 'C0027497', 'C0042963']"
-N2,102,"['Pain', 'Dyspnea']","['C0030193', 'C0013404']"
-N3,103,"['Nausea', 'Vomiting']","['C0027497', 'C0042963']"
-N4,104,"['Pain', 'Nausea']","['C0030193', 'C0027497']"

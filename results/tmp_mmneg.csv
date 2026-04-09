@@ -1,2 +1,0 @@
-note_id,subject_id,symptoms,cui
-10000032-DS-21,10000032,"['Pain', 'Dyspnea', 'Wheezing', 'Hemoptysis', 'Abdominal Pain', 'Dysuria']","['C0030193', 'C0013404', 'C0043144', 'C0019079', 'C0000737', 'C0013428']"
