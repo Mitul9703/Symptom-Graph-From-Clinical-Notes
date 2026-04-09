@@ -1,0 +1,7 @@
+subject_id,note_id,concept_name,cui,score,semantic_types
+10000032,10000032-DS-21,Pain,C0030193,16.58,[sosy]
+10000032,10000032-DS-21,Dyspnea,C0013404,16.11,[sosy]
+10000032,10000032-DS-21,Wheezing,C0043144,10.13,[sosy]
+10000032,10000032-DS-21,Hemoptysis,C0019079,5.06,[sosy]
+10000032,10000032-DS-21,Abdominal Pain,C0000737,4.14,[sosy]
+10000032,10000032-DS-21,Dysuria,C0013428,2.3,[sosy]

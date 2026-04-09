@@ -48,6 +48,7 @@ load_env_file()
 from src.extraction.extract_symptoms import (
     run_metamap, 
     extract_symptoms, 
+    get_negation_candidates,
     is_negated,
     filter_symptom_semantic_types,
     clean_clinical_text
@@ -82,7 +83,8 @@ def extract_and_filter_symptoms(note_text: str, note_id: int) -> list[dict]:
         # Remove negated symptoms
         filtered_symptoms = []
         for symptom in symptoms:
-            if not is_negated(cleaned_text, symptom['concept_name']):
+            negation_candidates = get_negation_candidates(symptom)
+            if not is_negated(cleaned_text, negation_candidates):
                 symptom['note_id'] = note_id
                 filtered_symptoms.append(symptom)
         

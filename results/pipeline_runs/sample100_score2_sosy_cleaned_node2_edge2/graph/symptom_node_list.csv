@@ -1,0 +1,48 @@
+cui,label,note_frequency,weighted_degree
+C0013404,Dyspnea,66,302
+C0030193,Pain,54,269
+C0043144,Wheezing,47,210
+C0008031,Chest Pain,23,120
+C0917801,Sleeplessness,23,108
+C0042571,Vertigo,19,92
+C0000737,Abdominal Pain,17,91
+C0018681,Headache,17,83
+C0015230,Exanthema,20,81
+C0015967,Fever,16,80
+C0012833,Dizziness,11,60
+C0009806,Constipation,14,59
+C0004093,Asthenia,12,57
+C0013428,Dysuria,9,44
+C0027497,Nausea,9,37
+C0220870,Lightheadedness,8,33
+C0039070,Syncope,9,31
+C0036572,Seizures,8,31
+C0004604,Back Pain,8,29
+C0028643,Numbness,7,28
+C0037763,Spasm,6,28
+C0002962,Angina Pectoris,7,26
+C0015644,Muscular fasciculation,5,25
+C0033774,Pruritus,5,25
+C2926602,"Discharge, body substance",5,22
+C5238761,Kawasaki Disease Symptom,5,21
+C5238862,Rheumatic Fever Symptom,5,21
+C0022346,Icterus,5,18
+C0026821,Muscle Cramp,4,18
+C0003862,Arthralgia,4,18
+C0007859,Neck Pain,4,15
+C0231528,Myalgia,3,14
+C0023380,Lethargy,5,13
+C0011991,Diarrhea,4,13
+C0015672,Fatigue,4,13
+C0042963,Vomiting,3,12
+C0242429,Sore Throat,4,11
+C0010200,Coughing,3,6
+C0231807,Dyspnea on exertion,3,6
+C0150055,Chronic pain,2,6
+C0016204,Flatulence,2,4
+C0577573,Mass of body region,2,4
+C2318663,chest pain radiating to back,2,4
+C3714552,Weakness,2,4
+C0024031,Low Back Pain,2,2
+C0085593,Chills,2,2
+C0233763,"Hallucinations, Visual",2,2

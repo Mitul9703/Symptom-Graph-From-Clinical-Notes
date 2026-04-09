@@ -1,0 +1,271 @@
+source_cui,target_cui,weight,source_label,target_label
+C0013404,C0030193,38,Dyspnea,Pain
+C0013404,C0043144,36,Dyspnea,Wheezing
+C0030193,C0043144,29,Pain,Wheezing
+C0013404,C0917801,21,Dyspnea,Sleeplessness
+C0008031,C0013404,21,Chest Pain,Dyspnea
+C2926602,C0013404,19,"Discharge, body substance",Dyspnea
+C0008031,C0030193,18,Chest Pain,Pain
+C0013404,C0015230,17,Dyspnea,Exanthema
+C0000737,C0030193,16,Abdominal Pain,Pain
+C0013404,C0042571,16,Dyspnea,Vertigo
+C0917801,C0043144,15,Sleeplessness,Wheezing
+C2926602,C0030193,13,"Discharge, body substance",Pain
+C0008031,C0043144,13,Chest Pain,Wheezing
+C0000737,C0013404,13,Abdominal Pain,Dyspnea
+C2926602,C0043144,12,"Discharge, body substance",Wheezing
+C0009806,C0030193,12,Constipation,Pain
+C0030193,C0917801,11,Pain,Sleeplessness
+C0013404,C0018681,11,Dyspnea,Headache
+C0015967,C0030193,11,Fever,Pain
+C0015230,C0043144,10,Exanthema,Wheezing
+C0018681,C0030193,10,Headache,Pain
+C0012833,C0013404,9,Dizziness,Dyspnea
+C0042571,C0043144,9,Vertigo,Wheezing
+C0015967,C0043144,9,Fever,Wheezing
+C0009806,C0013404,9,Constipation,Dyspnea
+C0917801,C0042571,9,Sleeplessness,Vertigo
+C0018681,C0917801,9,Headache,Sleeplessness
+C0015230,C0030193,9,Exanthema,Pain
+C0000737,C0043144,9,Abdominal Pain,Wheezing
+C0030193,C0042571,8,Pain,Vertigo
+C0013404,C0220870,8,Dyspnea,Lightheadedness
+C0008031,C2926602,8,Chest Pain,"Discharge, body substance"
+C0013404,C0015967,8,Dyspnea,Fever
+C2926602,C0917801,8,"Discharge, body substance",Sleeplessness
+C0015230,C0917801,8,Exanthema,Sleeplessness
+C0027497,C0030193,8,Nausea,Pain
+C0013428,C0043144,7,Dysuria,Wheezing
+C0012833,C0220870,7,Dizziness,Lightheadedness
+C0009806,C2926602,7,Constipation,"Discharge, body substance"
+C0013404,C0013428,7,Dyspnea,Dysuria
+C0004604,C0030193,7,Back Pain,Pain
+C0013404,C0039070,7,Dyspnea,Syncope
+C0009806,C0015967,7,Constipation,Fever
+C0004093,C0030193,6,Asthenia,Pain
+C0015230,C0042571,6,Exanthema,Vertigo
+C0002962,C0030193,6,Angina Pectoris,Pain
+C0013428,C0030193,6,Dysuria,Pain
+C0004093,C0018681,6,Asthenia,Headache
+C0000737,C0008031,6,Abdominal Pain,Chest Pain
+C0008031,C0042571,6,Chest Pain,Vertigo
+C0012833,C0030193,6,Dizziness,Pain
+C0018681,C0043144,6,Headache,Wheezing
+C0030193,C0037763,6,Pain,Spasm
+C0013428,C0917801,5,Dysuria,Sleeplessness
+C0004093,C0013404,5,Asthenia,Dyspnea
+C0028643,C0030193,5,Numbness,Pain
+C0008031,C0009806,5,Chest Pain,Constipation
+C0002962,C0013404,5,Angina Pectoris,Dyspnea
+C0002962,C0043144,5,Angina Pectoris,Wheezing
+C5238761,C5238862,5,Kawasaki Disease Symptom,Rheumatic Fever Symptom
+C0000737,C2926602,5,Abdominal Pain,"Discharge, body substance"
+C0018681,C0042571,5,Headache,Vertigo
+C0018681,C0015644,5,Headache,Muscular fasciculation
+C0018681,C0028643,5,Headache,Numbness
+C0009806,C0043144,5,Constipation,Wheezing
+C0039070,C0043144,5,Syncope,Wheezing
+C0012833,C0042571,5,Dizziness,Vertigo
+C0000737,C0013428,5,Abdominal Pain,Dysuria
+C0008031,C0012833,5,Chest Pain,Dizziness
+C0027497,C0043144,5,Nausea,Wheezing
+C0015230,C0015967,5,Exanthema,Fever
+C2926602,C0015230,5,"Discharge, body substance",Exanthema
+C0000737,C0015967,5,Abdominal Pain,Fever
+C0028643,C0036572,4,Numbness,Seizures
+C0003862,C0043144,4,Arthralgia,Wheezing
+C0013404,C0022346,4,Dyspnea,Icterus
+C0013404,C0037763,4,Dyspnea,Spasm
+C0030193,C0036572,4,Pain,Seizures
+C0030193,C0033774,4,Pain,Pruritus
+C0015644,C0030193,4,Muscular fasciculation,Pain
+C0013404,C5238862,4,Dyspnea,Rheumatic Fever Symptom
+C0015644,C0028643,4,Muscular fasciculation,Numbness
+C0018681,C0036572,4,Headache,Seizures
+C0013404,C0036572,4,Dyspnea,Seizures
+C0013404,C0033774,4,Dyspnea,Pruritus
+C2926602,C0012833,4,"Discharge, body substance",Dizziness
+C2926602,C0033774,4,"Discharge, body substance",Pruritus
+C2926602,C0042571,4,"Discharge, body substance",Vertigo
+C0220870,C0043144,4,Lightheadedness,Wheezing
+C0000737,C0027497,4,Abdominal Pain,Nausea
+C0013404,C0007859,4,Dyspnea,Neck Pain
+C0013404,C5238761,4,Dyspnea,Kawasaki Disease Symptom
+C0030193,C0039070,4,Pain,Syncope
+C0012833,C0043144,4,Dizziness,Wheezing
+C0026821,C0030193,4,Muscle Cramp,Pain
+C0002962,C0008031,4,Angina Pectoris,Chest Pain
+C2926602,C0015967,4,"Discharge, body substance",Fever
+C0004093,C0027497,4,Asthenia,Nausea
+C0015967,C0917801,4,Fever,Sleeplessness
+C0008031,C0039070,4,Chest Pain,Syncope
+C0011991,C0013404,4,Diarrhea,Dyspnea
+C0013404,C0027497,4,Dyspnea,Nausea
+C0003862,C0013404,3,Arthralgia,Dyspnea
+C0004093,C0009806,3,Asthenia,Constipation
+C0004604,C0043144,3,Back Pain,Wheezing
+C0013404,C0015672,3,Dyspnea,Fatigue
+C0000737,C0009806,3,Abdominal Pain,Constipation
+C0004604,C0015967,3,Back Pain,Fever
+C0004604,C0015230,3,Back Pain,Exanthema
+C0008031,C0015967,3,Chest Pain,Fever
+C0008031,C0015230,3,Chest Pain,Exanthema
+C0013404,C0231528,3,Dyspnea,Myalgia
+C0004604,C0013404,3,Back Pain,Dyspnea
+C0013404,C0028643,3,Dyspnea,Numbness
+C5238761,C0030193,3,Kawasaki Disease Symptom,Pain
+C2926602,C0220870,3,"Discharge, body substance",Lightheadedness
+C0030193,C5238862,3,Pain,Rheumatic Fever Symptom
+C2926602,C0018681,3,"Discharge, body substance",Headache
+C2926602,C0028643,3,"Discharge, body substance",Numbness
+C0004093,C0042571,3,Asthenia,Vertigo
+C0220870,C0042571,3,Lightheadedness,Vertigo
+C0004093,C0012833,3,Asthenia,Dizziness
+C2926602,C0023380,3,"Discharge, body substance",Lethargy
+C0022346,C0042571,3,Icterus,Vertigo
+C0026821,C0037763,3,Muscle Cramp,Spasm
+C0026821,C0043144,3,Muscle Cramp,Wheezing
+C0004093,C0028643,3,Asthenia,Numbness
+C0009806,C0037763,3,Constipation,Spasm
+C0011991,C0030193,3,Diarrhea,Pain
+C0009806,C0917801,3,Constipation,Sleeplessness
+C0007859,C0030193,3,Neck Pain,Pain
+C0008031,C0220870,3,Chest Pain,Lightheadedness
+C0004093,C0036572,3,Asthenia,Seizures
+C0004093,C0015644,3,Asthenia,Muscular fasciculation
+C0033774,C0036572,3,Pruritus,Seizures
+C0015644,C0036572,3,Muscular fasciculation,Seizures
+C0030193,C0242429,3,Pain,Sore Throat
+C0000737,C0015230,3,Abdominal Pain,Exanthema
+C0013428,C0015230,3,Dysuria,Exanthema
+C2926602,C0036572,3,"Discharge, body substance",Seizures
+C5238761,C0043144,3,Kawasaki Disease Symptom,Wheezing
+C0003862,C0008031,3,Arthralgia,Chest Pain
+C0000737,C0917801,3,Abdominal Pain,Sleeplessness
+C0231528,C0043144,3,Myalgia,Wheezing
+C0018681,C0007859,3,Headache,Neck Pain
+C0007859,C0917801,3,Neck Pain,Sleeplessness
+C0015967,C0242429,3,Fever,Sore Throat
+C0015230,C0022346,3,Exanthema,Icterus
+C0004093,C0043144,3,Asthenia,Wheezing
+C5238862,C0043144,3,Rheumatic Fever Symptom,Wheezing
+C0015967,C0018681,3,Fever,Headache
+C0013428,C0042571,3,Dysuria,Vertigo
+C0013404,C0242429,3,Dyspnea,Sore Throat
+C0012833,C0039070,3,Dizziness,Syncope
+C0030193,C0042963,3,Pain,Vomiting
+C0004093,C0015967,3,Asthenia,Fever
+C0008031,C0917801,3,Chest Pain,Sleeplessness
+C0015230,C0023380,3,Exanthema,Lethargy
+C0013404,C0042963,3,Dyspnea,Vomiting
+C0023380,C0030193,2,Lethargy,Pain
+C0015967,C0026821,2,Fever,Muscle Cramp
+C0009806,C0242429,2,Constipation,Sore Throat
+C0018681,C0023380,2,Headache,Lethargy
+C0000737,C0016204,2,Abdominal Pain,Flatulence
+C0009806,C0026821,2,Constipation,Muscle Cramp
+C0037763,C0043144,2,Spasm,Wheezing
+C0008031,C0033774,2,Chest Pain,Pruritus
+C0015967,C0037763,2,Fever,Spasm
+C0012833,C0028643,2,Dizziness,Numbness
+C0009806,C0012833,2,Constipation,Dizziness
+C0012833,C0018681,2,Dizziness,Headache
+C0012833,C0015644,2,Dizziness,Muscular fasciculation
+C2926602,C2318663,2,"Discharge, body substance",chest pain radiating to back
+C0004604,C0037763,2,Back Pain,Spasm
+C0030193,C2318663,2,Pain,chest pain radiating to back
+C0917801,C2318663,2,Sleeplessness,chest pain radiating to back
+C0012833,C0036572,2,Dizziness,Seizures
+C0010200,C0043144,2,Coughing,Wheezing
+C0015644,C0033774,2,Muscular fasciculation,Pruritus
+C0023380,C0917801,2,Lethargy,Sleeplessness
+C0000737,C0004093,2,Abdominal Pain,Asthenia
+C0000737,C0018681,2,Abdominal Pain,Headache
+C0018681,C0033774,2,Headache,Pruritus
+C0010200,C0013404,2,Coughing,Dyspnea
+C0150055,C0015967,2,Chronic pain,Fever
+C0016204,C0030193,2,Flatulence,Pain
+C0033774,C0043144,2,Pruritus,Wheezing
+C0027497,C0039070,2,Nausea,Syncope
+C0027497,C0042963,2,Nausea,Vomiting
+C0015967,C0023380,2,Fever,Lethargy
+C0008031,C0027497,2,Chest Pain,Nausea
+C0022346,C0917801,2,Icterus,Sleeplessness
+C0231807,C0042571,2,Dyspnea on exertion,Vertigo
+C0008031,C0037763,2,Chest Pain,Spasm
+C0231807,C0022346,2,Dyspnea on exertion,Icterus
+C0013404,C0231807,2,Dyspnea,Dyspnea on exertion
+C2926602,C0027497,2,"Discharge, body substance",Nausea
+C0018681,C0022346,2,Headache,Icterus
+C0004093,C0004604,2,Asthenia,Back Pain
+C2926602,C0039070,2,"Discharge, body substance",Syncope
+C0085593,C0009806,2,Chills,Constipation
+C0577573,C0030193,2,Mass of body region,Pain
+C0220870,C0030193,2,Lightheadedness,Pain
+C0000737,C0042963,2,Abdominal Pain,Vomiting
+C0013404,C0026821,2,Dyspnea,Muscle Cramp
+C0000737,C0037763,2,Abdominal Pain,Spasm
+C0012833,C0577573,2,Dizziness,Mass of body region
+C0004093,C0015230,2,Asthenia,Exanthema
+C0004093,C0022346,2,Asthenia,Icterus
+C0000737,C0039070,2,Abdominal Pain,Syncope
+C0011991,C0220870,2,Diarrhea,Lightheadedness
+C0004093,C0037763,2,Asthenia,Spasm
+C0011991,C0012833,2,Diarrhea,Dizziness
+C0220870,C0039070,2,Lightheadedness,Syncope
+C0033774,C0917801,2,Pruritus,Sleeplessness
+C0000737,C0011991,2,Abdominal Pain,Diarrhea
+C0000737,C0026821,2,Abdominal Pain,Muscle Cramp
+C0010200,C0917801,2,Coughing,Sleeplessness
+C0007859,C0043144,2,Neck Pain,Wheezing
+C0013428,C0015967,2,Dysuria,Fever
+C0015644,C0042571,2,Muscular fasciculation,Vertigo
+C0002962,C0003862,2,Angina Pectoris,Arthralgia
+C0024031,C0043144,2,Low Back Pain,Wheezing
+C0233763,C0043144,2,"Hallucinations, Visual",Wheezing
+C0003862,C0030193,2,Arthralgia,Pain
+C0000737,C0004604,2,Abdominal Pain,Back Pain
+C0008031,C0018681,2,Chest Pain,Headache
+C0036572,C0042571,2,Seizures,Vertigo
+C0231528,C0030193,2,Myalgia,Pain
+C0150055,C0043144,2,Chronic pain,Wheezing
+C0002962,C5238862,2,Angina Pectoris,Rheumatic Fever Symptom
+C0150055,C0030193,2,Chronic pain,Pain
+C0002962,C5238761,2,Angina Pectoris,Kawasaki Disease Symptom
+C0002962,C2926602,2,Angina Pectoris,"Discharge, body substance"
+C0011991,C2926602,2,Diarrhea,"Discharge, body substance"
+C0039070,C0042571,2,Syncope,Vertigo
+C0015672,C0042571,2,Fatigue,Vertigo
+C0008031,C5238862,2,Chest Pain,Rheumatic Fever Symptom
+C0004604,C0027497,2,Back Pain,Nausea
+C0008031,C0015672,2,Chest Pain,Fatigue
+C0003862,C0012833,2,Arthralgia,Dizziness
+C0004093,C2926602,2,Asthenia,"Discharge, body substance"
+C0231528,C5238862,2,Myalgia,Rheumatic Fever Symptom
+C5238761,C0231528,2,Kawasaki Disease Symptom,Myalgia
+C0917801,C0242429,2,Sleeplessness,Sore Throat
+C0013428,C0018681,2,Dysuria,Headache
+C0028643,C0042571,2,Numbness,Vertigo
+C0013404,C3714552,2,Dyspnea,Weakness
+C2926602,C0231807,2,"Discharge, body substance",Dyspnea on exertion
+C0013404,C0023380,2,Dyspnea,Lethargy
+C2926602,C0015644,2,"Discharge, body substance",Muscular fasciculation
+C0004093,C3714552,2,Asthenia,Weakness
+C0000737,C0036572,2,Abdominal Pain,Seizures
+C0000737,C0033774,2,Abdominal Pain,Pruritus
+C0000737,C0012833,2,Abdominal Pain,Dizziness
+C0015967,C0027497,2,Fever,Nausea
+C0015230,C0018681,2,Exanthema,Headache
+C0009806,C0015672,2,Constipation,Fatigue
+C0008031,C0013428,2,Chest Pain,Dysuria
+C0015230,C0027497,2,Exanthema,Nausea
+C0008031,C0231528,2,Chest Pain,Myalgia
+C0008031,C0042963,2,Chest Pain,Vomiting
+C0015230,C0015672,2,Exanthema,Fatigue
+C0012833,C0013428,2,Dizziness,Dysuria
+C0003862,C0220870,2,Arthralgia,Lightheadedness
+C0004604,C0009806,2,Back Pain,Constipation
+C0008031,C5238761,2,Chest Pain,Kawasaki Disease Symptom
+C0015967,C0042571,2,Fever,Vertigo
+C0015672,C0015967,2,Fatigue,Fever
+C0009806,C0042571,2,Constipation,Vertigo

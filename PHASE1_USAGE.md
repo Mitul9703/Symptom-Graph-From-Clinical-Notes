@@ -69,6 +69,20 @@ python scripts/batch_extract_symptoms.py
 ```
 Output: `results/extracted_symptoms.csv`
 
+**4. Run the extraction + graph pipeline together:**
+```powershell
+python scripts/run_symptom_graph_pipeline.py --nrows 100 --min-score 2.0
+```
+Output:
+- `results/pipeline_runs/<run_name>/symptoms_extract.csv`
+- `results/pipeline_runs/<run_name>/symptoms_extract_detailed.csv`
+- `results/pipeline_runs/<run_name>/graph/`
+
+To run with only symptom semantic types:
+```powershell
+python scripts/run_symptom_graph_pipeline.py --nrows 100 --min-score 2.0 --semantic-types sosy
+```
+
 ## Scripts
 
 All scripts load MetaMapLite paths from the project `.env` file.
@@ -97,6 +111,15 @@ python scripts/batch_extract_symptoms.py
 - Processes ALL discharge notes
 - Saves to: `results/extracted_symptoms.csv`
 - **Runtime:** Several hours (MetaMapLite is slow)
+
+### 4. End-to-End Extraction + Graph Pipeline
+```powershell
+python scripts/run_symptom_graph_pipeline.py --nrows 100 --min-score 2.0
+```
+- Runs note extraction and graph construction in one command
+- Writes outputs into a dedicated run folder under `results/pipeline_runs/`
+- Uses configurable score, node-frequency, and edge-weight thresholds
+- **Use for:** repeatable graph experiments on larger note subsets
 
 ## Output Format
 
@@ -155,12 +178,11 @@ df = load_discharge_notes(nrows=1000)  # Process first 1000 notes instead of all
 ```
 
 ### Change semantic type filtering
-Edit `src/extraction/extract_symptoms.py`, function `filter_symptom_semantic_types()`:
+Pass semantic types at the command line:
 
-```python
-# Default keeps [sosy] and [menp], change to:
-allowed_types = ['[sosy]']  # Only symptoms, not mental/behavioral
-allowed_types = ['[diap]', '[dsyn]']  # Add diagnostic procedures and diseases
+```powershell
+python scripts/test_batch_extract.py --semantic-types sosy
+python scripts/run_symptom_graph_pipeline.py --semantic-types sosy menp
 ```
 
 ## Core Functions

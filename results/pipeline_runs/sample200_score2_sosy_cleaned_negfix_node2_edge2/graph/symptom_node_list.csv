@@ -1,0 +1,74 @@
+cui,label,note_frequency,weighted_degree
+C0013404,Dyspnea,108,604
+C0000737,Abdominal Pain,71,434
+C0030193,Pain,86,431
+C0008031,Chest Pain,65,384
+C0012833,Dizziness,38,273
+C0018681,Headache,44,240
+C0015967,Fever,39,218
+C0042571,Vertigo,31,207
+C0043144,Wheezing,40,203
+C0013428,Dysuria,30,197
+C0039070,Syncope,31,182
+C0917801,Sleeplessness,33,176
+C0220870,Lightheadedness,24,173
+C0009806,Constipation,38,170
+C0004093,Asthenia,20,133
+C0027497,Nausea,23,128
+C0242429,Sore Throat,20,128
+C0011991,Diarrhea,21,124
+C0036572,Seizures,21,117
+C0231528,Myalgia,16,104
+C0019079,Hemoptysis,16,99
+C0023380,Lethargy,15,66
+C0015672,Fatigue,12,61
+C0003862,Arthralgia,10,57
+C0028643,Numbness,10,54
+C0018926,Hematemesis,6,50
+C0040822,Tremor,10,46
+C0004604,Back Pain,12,42
+C2926602,"Discharge, body substance",9,39
+C0042963,Vomiting,8,38
+C0015230,Exanthema,9,36
+C5238761,Kawasaki Disease Symptom,7,35
+C1457887,Symptoms,7,35
+C5238862,Rheumatic Fever Symptom,7,35
+C0037763,Spasm,9,33
+C0700200,Presyncope,6,30
+C0033774,Pruritus,6,29
+C0085593,Chills,6,26
+C3714552,Weakness,5,26
+C0002962,Angina Pectoris,6,25
+C0007859,Neck Pain,7,24
+C0016382,Flushing,6,23
+C0024031,Low Back Pain,6,19
+C0026821,Muscle Cramp,6,19
+C0037011,Shoulder Pain,5,18
+C0003578,Apnea,5,17
+C3887611,Restlessness,3,16
+C0149746,Orthostasis,4,13
+C0231807,Dyspnea on exertion,3,12
+C0010200,Coughing,3,11
+C0234230,"Pain, Burning",3,10
+C0150055,Chronic pain,4,9
+C0235031,Neurologic Symptoms,4,9
+C0019825,Hoarseness,3,8
+C0006625,Cachexia,2,8
+C0016199,Flank Pain,2,8
+C1135120,Breakthrough Pain,3,6
+C0027498,Nausea and vomiting,3,6
+C0221150,Swallowing painful,2,6
+C2073348,chest pain radiating to neck,2,6
+C0085636,Photophobia,2,4
+C0476273,Respiratory distress,2,4
+C3494358,Prodromal Symptoms,2,4
+C2129214,Loose stool,2,4
+C0233407,Disorientation,2,4
+C0005874,Blushing,2,4
+C2318663,chest pain radiating to back,2,2
+C0040460,Toothache,2,2
+C0751534,Syncopal Episode,2,2
+C0233763,"Hallucinations, Visual",2,2
+C0232766,Asterixis,2,2
+C0020175,Hunger,2,2
+C0016204,Flatulence,2,2
