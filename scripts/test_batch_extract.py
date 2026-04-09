@@ -13,10 +13,9 @@ from pathlib import Path
 # Add parent directory to path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-# Set MetaMap paths using relative paths
-project_root = Path(__file__).parent.parent
-os.environ["METAMAP_PATH"] = str(project_root / "software_folder" / "metamap" / "public_mm_lite" / "metamaplite.bat")
-os.environ["METAMAP_INDEX_PATH"] = str(project_root / "software_folder" / "metamap" / "public_mm_lite" / "data" / "ivf" / "2022AA" / "USAbase")
+from src.config import load_env_file
+
+load_env_file()
 
 from src.extraction.extract_symptoms import (
     run_metamap, 

@@ -33,33 +33,28 @@ Phase 1 extracts medical symptoms from MIMIC-IV discharge notes using MetaMapLit
    pip install -r requirements.txt
    ```
 
-3. **Create the software folder structure:**
-   ```
-   sml-proj/
-   └── software_folder/
-       └── metamap/
-           └── public_mm_lite/    # Extract MetaMap here
-               ├── metamaplite.bat (Windows) or metamaplite (Linux/Mac)
-               ├── data/
-               └── ...
-   ```
+3. **Install MetaMapLite anywhere on your machine**
+   - The project does not require a fixed folder layout
+   - You only need:
+     - the MetaMapLite executable
+     - the `USAbase` index directory
 
-4. **Place MetaMapLite:**
-   - Download MetaMapLite (public_mm_lite)
-   - Extract it to: `software_folder/metamap/public_mm_lite/`
-   - Ensure UMLS index is included: `software_folder/metamap/public_mm_lite/data/ivf/2022AA/USAbase/`
+4. **Create a local `.env` file in the project root**
+   - Copy `.env.example` to `.env`
+   - Set:
+     - `METAMAP_BIN` to your local MetaMapLite executable
+     - `METAMAP_INDEX_DIR` to your local `USAbase` directory
 
-5. **That's it!** 
-   - No environment variables to set
-   - Scripts automatically find MetaMap using relative paths
-   - Works for all team members with their own local setup
+5. **That's it!**
+   - Paths stay local to each developer
+   - No hardcoded machine-specific paths in the code
+   - Works across macOS, Linux, and Windows
 
 ## Quick Start
 
-**1. Set up the software folder (one-time):**
+**1. Create your local config (one-time):**
 ```powershell
-# Create  a folder named software_folder in root and extract MetaMap here:
-# software_folder/metamap/public_mm_lite/
+# Copy .env.example to .env and fill in your local MetaMap paths
 ```
 
 **2. Test that everything works (processes 5 notes):**
@@ -76,7 +71,7 @@ Output: `results/extracted_symptoms.csv`
 
 ## Scripts
 
-All scripts automatically find MetaMapLite using relative paths - **no environment variables needed!**
+All scripts load MetaMapLite paths from the project `.env` file.
 
 ### 1. Single Note Extraction (Testing)
 ```powershell
@@ -187,20 +182,24 @@ Phase 2 will use `results/extracted_symptoms.csv` to:
 
 ## Troubleshooting
 
-**Error: "FileNotFoundError: The directory name is invalid"**
-- Verify `software_folder/metamap/public_mm_lite/` exists in the project root
-- Check that `data/ivf/2022AA/USAbase/` UMLS index is present
-- Ensure you're running scripts from the project root directory
+**Error: "Missing required environment variable"**
+- Copy `.env.example` to `.env`
+- Set `METAMAP_BIN` and `METAMAP_INDEX_DIR`
+
+**Error: "MetaMap executable not found" or "MetaMap index directory not found"**
+- Verify the paths in `.env` are correct for your machine
+- On macOS/Linux, `METAMAP_BIN` should usually point to `metamaplite.sh`
+- On Windows, `METAMAP_BIN` should usually point to `metamaplite.bat`
 
 **Error: "FileNotFoundError: Could not find file: data/raw/discharge.csv"**
 - Make sure MIMIC-IV discharge.csv is in the `data/raw/` directory
 - Ensure you're running scripts from the project root
 
 **Error: MetaMap command not found or won't execute**
-- On Windows: Verify `metamaplite.bat` exists in `software_folder/metamap/public_mm_lite/`
-- On Linux/Mac: Verify `metamaplite` executable exists and has execute permissions: 
+- On Windows: Verify `METAMAP_BIN` points to `metamaplite.bat`
+- On Linux/Mac: Verify `METAMAP_BIN` points to `metamaplite.sh` and has execute permissions:
   ```bash
-  chmod +x software_folder/metamap/public_mm_lite/metamaplite
+  chmod +x /path/to/metamaplite.sh
   ```
 - Ensure Java is installed and accessible
 

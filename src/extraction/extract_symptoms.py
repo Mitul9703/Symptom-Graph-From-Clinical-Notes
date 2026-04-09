@@ -3,9 +3,7 @@ import subprocess
 import re
 
 from pathlib import Path
-
-METAMAP_PATH = os.getenv("METAMAP_PATH")
-INDEX_PATH = os.getenv("METAMAP_INDEX_PATH")
+from src.config import get_metamap_paths
 
 
 def clean_clinical_text(text: str) -> str:
@@ -31,19 +29,17 @@ def clean_clinical_text(text: str) -> str:
 
 
 def run_metamap(text: str) -> str:
-    if not METAMAP_PATH or not INDEX_PATH:
-        raise ValueError("MetaMap paths not set. Please set environment variables.")
-    
+    metamap_path, index_path = get_metamap_paths()
+
     # Clean the text before processing
     text = clean_clinical_text(text)
-    
-    metamap_path = Path(METAMAP_PATH)
+
     metamap_dir = metamap_path.parent
 
     command = [
         str(metamap_path),
         "--pipe",
-        f"--indexdir={INDEX_PATH}",
+        f"--indexdir={index_path}",
     ]
 
     result = subprocess.run(
