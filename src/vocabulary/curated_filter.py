@@ -28,6 +28,16 @@ EXCLUDED_SYMPTOM_CUIS: dict[str, str] = {
     "C0030201": "Procedure-specific concept rather than generic symptom node.",
     "C1619712": "Procedure-specific concept rather than generic symptom node.",
     "C5544465": "Diagnosis label rather than reusable symptom node.",
+    "C0086132": "Broad affective symptom bucket rather than a specific symptom node.",
+    "C0087169": "Broad withdrawal bucket rather than a specific symptom node.",
+    "C5441521": "Generic complaint finding rather than a reusable symptom node.",
+    "C0302539": "Broad neurologic-event wording rather than a specific symptom node.",
+    "C0424790": "Observation-style concept rather than a symptom node.",
+    "C0015411": "Broad manifestation bucket rather than a specific symptom node.",
+    "C0750731": "Generic physical-appearance concept rather than a symptom node.",
+    "C0234375": "Overly specific low-signal tremor variant not useful for the shared graph.",
+    "C0520909": "Procedure-specific postoperative concept rather than generic symptom node.",
+    "C2215257": "Procedure-specific postoperative concept rather than generic symptom node.",
 }
 
 

@@ -1,21 +1,31 @@
 cui,reason
+C0015411,Broad manifestation bucket rather than a specific symptom node.
 C0020450,Diagnosis label rather than reusable symptom node.
 C0030201,Procedure-specific concept rather than generic symptom node.
 C0037088,Umbrella bucket concept rather than a specific symptom.
 C0037090,Umbrella bucket concept rather than a specific symptom.
+C0086132,Broad affective symptom bucket rather than a specific symptom node.
+C0087169,Broad withdrawal bucket rather than a specific symptom node.
 C0221423,"Generic finding concept, not a specific symptom."
+C0234375,Overly specific low-signal tremor variant not useful for the shared graph.
 C0235031,Umbrella neurologic bucket rather than a specific symptom.
+C0302539,Broad neurologic-event wording rather than a specific symptom node.
+C0424790,Observation-style concept rather than a symptom node.
 C0520904,Procedure-specific concept rather than generic symptom node.
+C0520909,Procedure-specific postoperative concept rather than generic symptom node.
 C0525041,Broad manifestation bucket rather than a specific symptom.
 C0574785,Umbrella urinary bucket rather than a specific symptom.
 C0577573,"Generic body-region finding, not a symptom."
+C0750731,Generic physical-appearance concept rather than a symptom node.
 C0751378,Umbrella neurologic bucket rather than a specific symptom.
 C1457887,Umbrella bucket concept rather than a specific symptom.
 C1619712,Procedure-specific concept rather than generic symptom node.
 C2106654,History statement rather than an active symptom.
+C2215257,Procedure-specific postoperative concept rather than generic symptom node.
 C2926602,Administrative discharge artifact rather than bodily discharge symptom.
 C3160897,Etiology-specific diagnosis label rather than generic symptom node.
 C3494358,Umbrella prodromal bucket rather than a specific symptom.
 C5238761,Disease-specific pseudo-symptom concept.
 C5238862,Disease-specific pseudo-symptom concept.
+C5441521,Generic complaint finding rather than a reusable symptom node.
 C5544465,Diagnosis label rather than reusable symptom node.
