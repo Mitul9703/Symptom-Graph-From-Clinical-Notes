@@ -22,6 +22,7 @@ from src.extraction.extract_symptoms import (
     clean_clinical_text
 )
 from src.data.load_data import load_discharge_notes
+from src.vocabulary.curated_filter import filter_extracted_symptoms
 
 if __name__ == "__main__":
     df = load_discharge_notes(nrows=1)
@@ -44,6 +45,7 @@ if __name__ == "__main__":
     
     # Filter by semantic type (Sign/Symptom, Mental/Behavioral)
     symptoms = filter_symptom_semantic_types(symptoms)
+    symptoms = filter_extracted_symptoms(symptoms)
     print(f"After semantic filtering: {len(symptoms)} concepts")
     
     # Remove negated symptoms

@@ -9,6 +9,7 @@ The current implementation covers:
 - grouped note-level symptom datasets
 - CUI-based symptom graph construction
 - sequential and parallel end-to-end pipeline runs
+- a separate interactive graph web app for browser-based exploration
 
 ## Repository Layout
 
@@ -17,6 +18,7 @@ SML_implementation/
 ├── data/raw/discharge.csv
 ├── results/
 │   └── final_symptom_graph_7820_notes/
+├── graph_webapp/
 ├── scripts/
 ├── src/
 ├── .env.example
@@ -142,6 +144,9 @@ Outputs:
 
 - [`scripts/analyze_extracted_symptoms.py`](/Users/mitulkrishna/Documents/SMLProject/SML_implementation/scripts/analyze_extracted_symptoms.py)
   Audits extracted concepts, semantic types, scores, and graph density.
+
+- [`scripts/export_graph_webapp_data.py`](/Users/mitulkrishna/Documents/SMLProject/SML_implementation/scripts/export_graph_webapp_data.py)
+  Converts Python-generated graph CSVs into JSON for the interactive web app.
 
 ### Legacy / Debug-Oriented Scripts
 
@@ -300,6 +305,26 @@ Columns:
 - `label`
 - `note_frequency`
 - `weighted_degree`
+
+## Interactive Web App
+
+The repo now includes a separate browser-based graph explorer in:
+
+- [`graph_webapp/README.md`](/Users/mitulkrishna/Documents/SMLProject/SML_implementation/graph_webapp/README.md)
+
+Stack:
+- React
+- TypeScript
+- Vite
+- Cytoscape.js
+- `cytoscape-fcose` for force-directed layout
+
+Design principle:
+- Python builds and exports the graph
+- the web app loads the exported graph JSON
+- JavaScript handles interaction, filtering, layout, and inspection
+
+This keeps one source of truth for graph construction and also makes the UI a good future home for RWR result exploration.
 
 ## Current Final Artifact in This Branch
 

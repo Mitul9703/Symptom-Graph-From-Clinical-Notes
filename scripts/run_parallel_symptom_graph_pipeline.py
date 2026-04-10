@@ -44,6 +44,7 @@ from src.graph.build_graph import (
     save_node_list,
     visualize_graph,
 )
+from src.vocabulary.curated_filter import filter_extracted_symptoms
 
 
 load_env_file()
@@ -162,6 +163,7 @@ def process_note(record: dict) -> list[dict]:
         symptoms,
         allowed_types=record["allowed_semantic_types"],
     )
+    symptoms = filter_extracted_symptoms(symptoms)
 
     if record["min_score"] is not None:
         symptoms = [symptom for symptom in symptoms if symptom["score"] >= record["min_score"]]

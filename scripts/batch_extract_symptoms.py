@@ -54,6 +54,7 @@ from src.extraction.extract_symptoms import (
     clean_clinical_text
 )
 from src.data.load_data import load_discharge_notes
+from src.vocabulary.curated_filter import filter_extracted_symptoms
 
 
 def extract_and_filter_symptoms(note_text: str, note_id: int) -> list[dict]:
@@ -79,6 +80,7 @@ def extract_and_filter_symptoms(note_text: str, note_id: int) -> list[dict]:
         
         # Filter by semantic type (keep only symptoms and behavioral dysfunctions)
         symptoms = filter_symptom_semantic_types(symptoms)
+        symptoms = filter_extracted_symptoms(symptoms)
         
         # Remove negated symptoms
         filtered_symptoms = []

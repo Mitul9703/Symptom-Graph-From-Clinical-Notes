@@ -3,10 +3,16 @@ import argparse
 from collections import Counter
 from itertools import combinations
 from pathlib import Path
+import sys
 
 import matplotlib.pyplot as plt
 import networkx as nx
 import pandas as pd
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(PROJECT_ROOT))
+
+from src.vocabulary.curated_filter import filter_grouped_symptom_df
 
 
 DATA_PATH = Path("results/symptoms_extract.csv")
@@ -21,10 +27,12 @@ def load_extracted_symptoms(csv_path: Path) -> pd.DataFrame:
 
 
 def parse_list_column(value):
-    if pd.isna(value):
-        return []
     if isinstance(value, list):
         return value
+    if isinstance(value, tuple):
+        return list(value)
+    if pd.isna(value):
+        return []
     return ast.literal_eval(value)
 
 
@@ -71,7 +79,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def clean_note_symptoms(df: pd.DataFrame) -> pd.DataFrame:
-    df = df.copy()
+    df = filter_grouped_symptom_df(df)
 
     # Parse stringified lists into real Python lists
     df["symptoms"] = df["symptoms"].apply(parse_list_column)
@@ -125,6 +133,33 @@ def edge_counter_to_dataframe(pair_counter: Counter, label_map: dict[str, str]) 
     edge_df["source_label"] = edge_df["source_cui"].map(label_map)
     edge_df["target_label"] = edge_df["target_cui"].map(label_map)
     return edge_df.sort_values("weight", ascending=False).reset_index(drop=True)
+
+
+def add_edge_metrics(
+    edge_df: pd.DataFrame,
+    node_frequency: Counter,
+    total_notes: int,
+) -> pd.DataFrame:
+    if edge_df.empty:
+        return edge_df
+
+    metric_df = edge_df.copy()
+    metric_df["source_note_frequency"] = metric_df["source_cui"].map(node_frequency)
+    metric_df["target_note_frequency"] = metric_df["target_cui"].map(node_frequency)
+
+    union = (
+        metric_df["source_note_frequency"]
+        + metric_df["target_note_frequency"]
+        - metric_df["weight"]
+    )
+    metric_df["jaccard"] = metric_df["weight"] / union
+    metric_df["lift"] = (
+        metric_df["weight"] * total_notes
+    ) / (
+        metric_df["source_note_frequency"] * metric_df["target_note_frequency"]
+    )
+
+    return metric_df.sort_values("weight", ascending=False).reset_index(drop=True)
 
 
 def build_networkx_graph(edge_df: pd.DataFrame) -> nx.Graph:
@@ -281,12 +316,14 @@ def main():
     df = clean_note_symptoms(df)
     label_map = build_label_map(df)
     node_frequency = build_node_frequency(df)
+    total_notes = len(df)
 
     if args.min_node_frequency > 1:
         print(f"Applying minimum node frequency filter: {args.min_node_frequency}")
         df = filter_notes_by_node_frequency(df, node_frequency, args.min_node_frequency)
         label_map = build_label_map(df)
         node_frequency = build_node_frequency(df)
+        total_notes = len(df)
 
     print(f"Usable notes after cleaning: {len(df)}")
 
@@ -295,6 +332,7 @@ def main():
 
     edge_df = edge_counter_to_dataframe(pair_counter, label_map)
     edge_df = filter_edge_dataframe(edge_df, args.min_edge_weight)
+    edge_df = add_edge_metrics(edge_df, node_frequency, total_notes)
     edge_csv_path = output_dir / "symptom_edge_list.csv"
     edge_df.to_csv(edge_csv_path, index=False)
     print(f"Saved edge list to: {edge_csv_path}")

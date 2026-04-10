@@ -30,7 +30,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
 lib64/
 parts/
 sdist/
@@ -115,6 +114,18 @@ dmypy.json
 *.log
 db.sqlite3
 db.sqlite3-journal
+
+# =========================
+# JavaScript / Frontend
+# =========================
+node_modules/
+graph_webapp/node_modules/
+graph_webapp/dist/
+.npm/
+.pnpm-store/
+.yarn/
+.parcel-cache/
+vite.svg
 
 # =========================
 # Cursor (AI editor)

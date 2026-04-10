@@ -30,6 +30,7 @@ from src.extraction.extract_symptoms import (
     normalize_semantic_types,
 )
 from src.data.load_data import load_discharge_notes
+from src.vocabulary.curated_filter import filter_extracted_symptoms
 
 
 def extract_and_filter_symptoms(
@@ -61,6 +62,7 @@ def extract_and_filter_symptoms(
             symptoms,
             allowed_types=allowed_semantic_types,
         )
+        symptoms = filter_extracted_symptoms(symptoms)
 
         if min_score is not None:
             symptoms = [symptom for symptom in symptoms if symptom["score"] >= min_score]
