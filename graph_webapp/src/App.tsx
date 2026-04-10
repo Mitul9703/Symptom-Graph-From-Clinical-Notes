@@ -6,6 +6,7 @@ import type {
   GraphData,
   GraphEdge,
   GraphNode,
+  NeighborSummary,
   SelectionState,
 } from "./types";
 
@@ -124,18 +125,31 @@ export default function App() {
 
       const incidentEdges = filteredEdges
         .filter((edge) => edge.source === node.id || edge.target === node.id)
-        .sort((left, right) => right.weight - left.weight);
+        .sort((left, right) => right.jaccard - left.jaccard);
 
-      const neighbors = incidentEdges
-        .map((edge) => (edge.source === node.id ? edge.target : edge.source))
-        .map((neighborId) => displayNodeMap.get(neighborId))
-        .filter((neighbor): neighbor is GraphNode => Boolean(neighbor))
-        .sort((left, right) => right.noteFrequency - left.noteFrequency);
+      const neighborSummaries = incidentEdges
+        .map((edge): NeighborSummary | null => {
+          const neighborId = edge.source === node.id ? edge.target : edge.source;
+          const neighbor = displayNodeMap.get(neighborId);
+          if (!neighbor) {
+            return null;
+          }
+          return { node: neighbor, edge };
+        })
+        .filter((item): item is NeighborSummary => Boolean(item));
 
       return {
         kind: "node",
         node,
-        neighbors,
+        neighborsByJaccard: [...neighborSummaries].sort(
+          (left, right) => right.edge.jaccard - left.edge.jaccard,
+        ),
+        neighborsByWeight: [...neighborSummaries].sort(
+          (left, right) => right.edge.weight - left.edge.weight,
+        ),
+        neighborsByLift: [...neighborSummaries].sort(
+          (left, right) => right.edge.lift - left.edge.lift,
+        ),
         incidentEdges,
       };
     }

@@ -36,6 +36,7 @@ input {
   display: grid;
   grid-template-columns: 360px minmax(0, 1fr);
   height: 100vh;
+  min-height: 0;
 }
 
 .sidebar-shell {
@@ -43,6 +44,9 @@ input {
   flex-direction: column;
   gap: 16px;
   padding: 18px 16px;
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
   background:
     linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(17, 24, 39, 0.98));
   border-right: 1px solid rgba(148, 163, 184, 0.14);
@@ -120,6 +124,7 @@ input {
 
 .sidebar-info {
   flex: 1;
+  min-height: 0;
   overflow: auto;
   padding: 16px;
   border-radius: 18px;
@@ -272,6 +277,7 @@ input {
   }
 
   .sidebar-shell {
+    height: auto;
     min-height: 42vh;
     border-right: 0;
     border-bottom: 1px solid rgba(148, 163, 184, 0.14);

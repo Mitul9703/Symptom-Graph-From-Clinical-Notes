@@ -65,6 +65,14 @@ export default function DetailsPanel({
               <dd>{edge.weight}</dd>
             </div>
             <div>
+              <dt>Jaccard</dt>
+              <dd>{edge.jaccard.toFixed(3)}</dd>
+            </div>
+            <div>
+              <dt>Lift</dt>
+              <dd>{edge.lift.toFixed(3)}</dd>
+            </div>
+            <div>
               <dt>ID</dt>
               <dd>{edge.id}</dd>
             </div>
@@ -73,7 +81,7 @@ export default function DetailsPanel({
       );
     }
 
-    const { node, neighbors, incidentEdges } = selection;
+    const { node, neighborsByJaccard, neighborsByWeight, neighborsByLift, incidentEdges } = selection;
     return (
       <>
         <div className="info-empty-title">{node.label}</div>
@@ -92,20 +100,22 @@ export default function DetailsPanel({
           </div>
           <div>
             <dt>Visible neighbors</dt>
-            <dd>{neighbors.length}</dd>
+            <dd>{neighborsByJaccard.length}</dd>
           </div>
         </dl>
 
         <div className="details-section">
-          <h3>Top neighbors</h3>
-          {neighbors.length === 0 ? (
+          <h3>Top neighbors by Jaccard</h3>
+          {neighborsByJaccard.length === 0 ? (
             <p className="muted">No visible neighbors under the current filters.</p>
           ) : (
             <ul className="plain-list">
-              {neighbors.slice(0, 12).map((neighbor) => (
-                <li key={neighbor.id}>
+              {neighborsByJaccard.slice(0, 10).map(({ node: neighbor, edge }) => (
+                <li key={`jaccard-${neighbor.id}`}>
                   <span>{neighbor.label}</span>
-                  <span className="list-meta">{neighbor.noteFrequency}</span>
+                  <span className="list-meta">
+                    j={edge.jaccard.toFixed(3)} | w={edge.weight}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -113,7 +123,43 @@ export default function DetailsPanel({
         </div>
 
         <div className="details-section">
-          <h3>Strongest edges</h3>
+          <h3>Top neighbors by Weight</h3>
+          {neighborsByWeight.length === 0 ? (
+            <p className="muted">No visible incident edges.</p>
+          ) : (
+            <ul className="plain-list">
+              {neighborsByWeight.slice(0, 8).map(({ node: neighbor, edge }) => (
+                <li key={`weight-${neighbor.id}`}>
+                  <span>{neighbor.label}</span>
+                  <span className="list-meta">
+                    w={edge.weight} | j={edge.jaccard.toFixed(3)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        <div className="details-section">
+          <h3>Top neighbors by Lift</h3>
+          {neighborsByLift.length === 0 ? (
+            <p className="muted">No visible incident edges.</p>
+          ) : (
+            <ul className="plain-list">
+              {neighborsByLift.slice(0, 8).map(({ node: neighbor, edge }) => (
+                <li key={`lift-${neighbor.id}`}>
+                  <span>{neighbor.label}</span>
+                  <span className="list-meta">
+                    l={edge.lift.toFixed(3)} | w={edge.weight}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+
+        <div className="details-section">
+          <h3>Selected edges</h3>
           {incidentEdges.length === 0 ? (
             <p className="muted">No visible incident edges.</p>
           ) : (
@@ -123,7 +169,9 @@ export default function DetailsPanel({
                   <span>
                     {edge.source === node.id ? edge.targetLabel : edge.sourceLabel}
                   </span>
-                  <span className="list-meta">w={edge.weight}</span>
+                  <span className="list-meta">
+                    w={edge.weight} | j={edge.jaccard.toFixed(3)} | l={edge.lift.toFixed(3)}
+                  </span>
                 </li>
               ))}
             </ul>

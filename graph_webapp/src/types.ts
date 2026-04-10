@@ -10,8 +10,12 @@ export type GraphEdge = {
   source: string;
   target: string;
   weight: number;
+  jaccard: number;
+  lift: number;
   sourceLabel: string;
   targetLabel: string;
+  sourceNoteFrequency: number;
+  targetNoteFrequency: number;
 };
 
 export type GraphMetadata = {
@@ -35,10 +39,17 @@ export type GraphStats = {
   maxEdgeWeight: number;
 };
 
+export type NeighborSummary = {
+  node: GraphNode;
+  edge: GraphEdge;
+};
+
 export type SelectedNode = {
   kind: "node";
   node: GraphNode;
-  neighbors: GraphNode[];
+  neighborsByJaccard: NeighborSummary[];
+  neighborsByWeight: NeighborSummary[];
+  neighborsByLift: NeighborSummary[];
   incidentEdges: GraphEdge[];
 };
 
