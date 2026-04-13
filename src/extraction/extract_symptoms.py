@@ -60,7 +60,11 @@ def clean_clinical_text(text: str) -> str:
     return cleaned_text
 
 
-def run_metamap(text: str, use_context_negation: bool = False) -> str:
+def run_metamap(
+    text: str,
+    use_context_negation: bool = False,
+    timeout_seconds: float | None = None,
+) -> str:
     metamap_path, index_path = get_metamap_paths()
 
     # Clean the text before processing
@@ -82,7 +86,8 @@ def run_metamap(text: str, use_context_negation: bool = False) -> str:
         text=True,
         capture_output=True,
         cwd=str(metamap_dir),
-        shell=False
+        shell=False,
+        timeout=timeout_seconds,
     )
 
     if result.returncode != 0:
