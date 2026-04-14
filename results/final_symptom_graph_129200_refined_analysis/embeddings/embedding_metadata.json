@@ -1,0 +1,5 @@
+{
+  "embedding_dim": 16,
+  "neighbor_top_k": 5,
+  "method": "spectral_svd_on_backbone_jaccard"
+}

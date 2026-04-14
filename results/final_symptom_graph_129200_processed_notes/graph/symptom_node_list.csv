@@ -1,0 +1,402 @@
+cui,label,note_frequency,weighted_degree
+C0013404,Dyspnea,62365,356712
+C0008031,Chest Pain,44983,275007
+C0000737,Abdominal Pain,44344,271832
+C0030193,Pain,51783,264189
+C0012833,Dizziness,24770,181573
+C0009806,Constipation,29311,166966
+C0042571,Vertigo,19630,150822
+C0018681,Headache,20749,144169
+C0013428,Dysuria,19047,143273
+C0015967,Fever,22605,133439
+C0027497,Nausea,19597,130682
+C0220870,Lightheadedness,15704,119010
+C0043144,Wheezing,19045,117594
+C0039070,Syncope,15241,98662
+C0917801,Sleeplessness,14923,88594
+C0011991,Diarrhea,12822,86147
+C0242429,Sore Throat,11568,85337
+C0231528,Myalgia,11030,85229
+C0003862,Arthralgia,10262,84264
+C0004604,Back Pain,11887,82047
+C0028643,Numbness,12744,81815
+C0036572,Seizures,10678,67479
+C0004093,Asthenia,8394,59927
+C0019079,Hemoptysis,6995,59065
+C0042963,Vomiting,8382,55550
+C0085593,Chills,6218,45782
+C0040822,Tremor,7098,43446
+C0015672,Fatigue,5734,42819
+C0023380,Lethargy,7122,42303
+C0033774,Pruritus,5256,41625
+C0018926,Hematemesis,4322,39764
+C0150055,Chronic pain,6023,38727
+C0037763,Spasm,5469,34424
+C0024031,Low Back Pain,5329,34082
+C0015230,Exanthema,4572,30191
+C0085636,Photophobia,2656,29073
+C0007859,Neck Pain,3778,25781
+C0026821,Muscle Cramp,3926,24494
+C0022346,Icterus,4133,24171
+C1135120,Breakthrough Pain,3475,20930
+C0232766,Asterixis,2931,20315
+C3714552,Weakness,2296,17990
+C0700200,Presyncope,2482,17390
+C0002962,Angina Pectoris,2499,16844
+C0010200,Coughing,2478,16584
+C0016382,Flushing,2615,16190
+C0149746,Orthostasis,2256,16095
+C0751534,Syncopal Episode,2231,15289
+C0016199,Flank Pain,2357,15258
+C0037011,Shoulder Pain,2284,14343
+C0006625,Cachexia,2000,12094
+C0036396,Sciatica,1838,11232
+C0234254,Radiating pain,1642,10653
+C3887611,Restlessness,1544,10447
+C0003578,Apnea,1835,10401
+C0234376,Action Tremor,1109,9319
+C4551520,Intention tremor,1079,9077
+C0234238,Ache,1289,8789
+C0026837,Muscle Rigidity,1396,8393
+C0020175,Hunger,1295,7789
+C0018989,Hemiparesis,1224,7400
+C0019825,Hoarseness,1263,7299
+C2318663,chest pain radiating to back,1027,7166
+C0027498,Nausea and vomiting,881,6699
+C0004134,Ataxia,938,6653
+C0751409,Upper Extremity Paresis,979,6581
+C2073348,chest pain radiating to neck,919,6326
+C0233407,Disorientation,953,5974
+C0751295,Memory Loss,919,5734
+C0233763,"Hallucinations, Visual",948,5531
+C0032617,Polyuria,753,5487
+C0005874,Blushing,844,5270
+C0151786,Muscle Weakness,645,4615
+C0016204,Flatulence,803,4570
+C0423640,Right Flank Pain,664,4298
+C0030794,Pelvic Pain,771,4178
+C0027066,Myoclonus,573,3940
+C0026838,Muscle Spasticity,559,3924
+C0233762,"Hallucinations, Auditory",715,3675
+C0013456,Earache,493,3571
+C0085602,Polydipsia,483,3537
+C1260880,Rhinorrhea,466,3518
+C0013395,Dyspepsia,537,3511
+C0151827,Eye pain,491,3332
+C0000727,"Abdomen, Acute",518,3297
+C0018834,Heartburn,518,3255
+C0085631,Agitation,559,3139
+C0010520,Cyanosis,494,3025
+C4048158,Convulsions,397,2767
+C0234378,Static Tremor,346,2709
+C0028084,Nightmares,480,2586
+C0015468,Facial Pain,389,2554
+C0000729,Abdominal Cramps,382,2518
+C0040460,Toothache,367,2287
+C0423641,Left Flank Pain,337,2186
+C0018991,Hemiplegia,351,2041
+C0234230,"Pain, Burning",298,2008
+C0015970,Fever of Unknown Origin,281,1974
+C0232493,Epigastric pain,288,1845
+C0038450,Stridor,323,1765
+C0149793,Amaurosis Fugax,227,1721
+C0751837,Gait Ataxia,231,1646
+C0231807,Dyspnea on exertion,286,1609
+C0015644,Muscular fasciculation,214,1533
+C1517205,Flare,242,1502
+C0233565,Bradykinesia,203,1425
+C0025287,Meningism,179,1373
+C0596240,Cancer Pain,169,1285
+C3854544,Pharyngalgia,166,1223
+C0751372,Nerve Pain,179,1183
+C0027796,Neuralgia,171,1124
+C0438716,Chest pressure,181,1122
+C0231218,Malaise,152,1096
+C0151564,Cogwheel Rigidity,162,1077
+C0019559,Hip joint pain,153,1071
+C4551516,Hip pain,153,1071
+C0427190,"Ataxia, Truncal",161,1064
+C0235081,"Tremor, Limb",167,1040
+C0013421,Dystonia,164,1037
+C0030200,"Pain, Intractable",158,1012
+C0024902,Mastodynia,191,962
+C0020453,Hyperesthesia,134,945
+C0037383,Sneezing,193,938
+C0751077,"Diplopia, Horizontal",121,866
+C4282165,Swollen Lymph Node,128,865
+C0235299,Right upper quadrant pain,148,850
+C0422885,Allochiria,124,850
+C0751494,Convulsive Seizures,134,849
+C0232491,Chronic abdominal pain,127,844
+C0037384,Snoring,130,818
+C0234379,Resting Tremor,113,812
+C0751535,"Syncope, Cardiogenic",107,762
+C0240419,Muscle tenderness,101,727
+C0476273,Respiratory distress,125,696
+C0474585,Feces color: tarry,117,668
+C0234373,Fine Tremor,114,662
+C0240327,"Taste, Metallic",110,662
+C0234233,Sore to touch,97,655
+C0235710,Chest discomfort,99,647
+C0751564,Pill Rolling Tremor,98,621
+C0427086,Involuntary Movements,98,597
+C0023222,Pain in lower limb,92,579
+C0392156,Akathisia,92,569
+C0751725,Posterior Cervical Pain,81,568
+C0423618,Throbbing Headache,74,552
+C0238637,Anal pain,86,551
+C0232292,Chest tightness,87,547
+C0034886,Rectal pain,80,527
+C3888418,Colicky Pain,85,522
+C0152169,Renal Colic,90,509
+C0020429,Hyperalgesia,78,504
+C0740363,Back Pain with Radiation,68,479
+C0221150,Swallowing painful,74,476
+C0221166,Paraparesis,70,475
+C2129214,Loose stool,71,466
+C1321898,Blood in stool,79,459
+C2318664,chest pain radiating to left arm,70,455
+C0596601,gastrointestinal gas,69,449
+C0474366,Generalized Headache,63,444
+C0231749,Knee pain,79,432
+C0259813,Drop Attack,60,426
+C0040485,Torticollis,76,415
+C0014724,Eructation,62,369
+C0233767,"Hallucinations, Tactile",62,355
+C0458247,Allodynia,43,340
+C0751078,"Diplopia, Intermittent",43,337
+C0026961,Mydriasis,58,335
+C0270697,Post-Lumbar Puncture Headache,52,326
+C0423623,Bilateral Headache,42,323
+C0027769,Nervousness,55,319
+C0740418,Chronic back pain,42,312
+C0028081,Night sweats,42,311
+C0017672,Glossalgia,48,300
+C0751536,"Syncope, Convulsive",42,293
+C0013911,Emaciation,49,292
+C0016512,Foot pain,62,282
+C0155002,Sudden Visual Loss,41,277
+C0234374,Coarse Tremor,41,261
+C0233765,"Hallucinations, Olfactory",45,251
+C0234250,"Pain, Referred",41,237
+C0239783,Inguinal pain,41,234
+C0242453,Prostatism,52,229
+C0751190,Sharp Headache,31,226
+C0877781,Hemicrania,29,225
+C0008033,Pleuritic pain,39,219
+C0029089,Ophthalmoplegia,35,218
+C0037771,"Paraparesis, Spastic",28,204
+C3665346,Unspecified visual loss,29,192
+C0522357,"Vertigo, Paroxysmal",27,191
+C1510416,Coffee ground vomiting,29,190
+C0234372,Intermittent Tremor,36,186
+C0033775,Pruritus Ani,35,183
+C0017650,Globus Sensation,34,180
+C0152116,Spasmodic torticollis,31,180
+C0009090,Cluttering,28,179
+C0270790,Quadriparesis,30,177
+C4551761,Excessive Daytime Sleepiness,28,175
+C0239377,Arm Pain,27,175
+C0241144,Petechiae of skin,30,170
+C0221776,Oral pain,23,169
+C2364111,Ageusia,23,165
+C0474368,Labor Pain,20,161
+C2202100,Pain in right hip joint,29,160
+C0746674,Generalized muscle weakness,27,160
+C0694551,Right lower quadrant pain,33,159
+C0151315,Neck stiffness,21,158
+C0574068,Rib pain,23,154
+C0235242,"Syncope, Effort",21,154
+C0522359,"Vertigo, Constant",17,148
+C0238551,Left lower quadrant pain,28,140
+C0023533,Leukorrhea,26,133
+C0850758,Pelvic pain female,23,128
+C0239511,Numbness of face,18,126
+C0236000,Jaw pain,26,125
+C0240991,"Ataxia, Sensory",20,121
+C0238656,Ankle pain,28,116
+C0233844,Clumsiness,18,116
+C0003564,Aphonia,21,114
+C0241374,Thigh pain,21,114
+C0034880,Hyperacusis,18,114
+C1291077,Abdominal bloating,17,111
+C0401149,Chronic constipation,20,109
+C0233766,"Hallucinations, Gustatory",18,109
+C2004489,Regurgitation,28,104
+C4317123,Myoclonic Seizures,19,104
+C0751410,Lower Extremity Paresis,18,102
+C0262384,Atypical chest pain,20,99
+C0578044,Pain of ear structure,17,98
+C2364135,Discomfort,19,93
+C0010201,Chronic cough,16,92
+C0424068,Verbal auditory hallucinations,20,86
+C0751412,Painful Paresthesias,14,86
+C0026825,Flaccid Muscle Tone,14,86
+C0277845,Retropulsion,17,82
+C0741451,Battle Sign,17,81
+C0850251,facet joint dysfunction,16,81
+C0578454,Neck swelling,16,77
+C0235068,"Scotoma, Scintillating",12,75
+C0241040,Pain of right shoulder joint,17,74
+C0240211,Lip swelling,18,73
+C0751492,"Sciatica, Bilateral",14,69
+C0751496,"Seizures, Sensory",15,68
+C0238552,Left upper quadrant pain,13,68
+C0232462,Decrease in appetite,9,68
+C0027424,Nasal congestion (finding),10,67
+C0008035,Chest wall pain,8,66
+C0476280,Musculoskeletal chest pain,8,66
+C1257861,Colonic Inertia,13,64
+C0266836,Infantile Colic,17,63
+C0751648,Recurrent Low Back Pain,12,63
+C0232487,Abdominal discomfort,14,61
+C0221785,Pain in wrist,12,56
+C0025587,Metatarsalgia,12,56
+C0241310,Suprapubic pain,10,56
+C0740425,Altered Taste,12,55
+C0235082,"Tremor, Muscle",8,55
+C0241416,Pain in toe,11,53
+C0850149,Dry cough,11,53
+C0232602,Retching,9,53
+C0239833,Hand pain,11,52
+C0233612,Waxy flexibility,12,51
+C0751900,"Tic, Motor",9,45
+C0235250,Hyperemesis,8,45
+C0236078,Pain in scrotum,10,44
+C0234245,Visceral Pain,9,43
+C0234435,"Syncope, Tussive",9,43
+C0426390,Bladder spasm,9,43
+C0239233,Early satiety,7,43
+C0312416,Morning Sickness,10,42
+C0149741,nipple discharge,9,42
+C0858722,Facial twitching,9,41
+C0427008,Stiffness,8,41
+C0234544,Todd Paralysis,7,41
+C0314719,Dryness of eye,7,40
+C1409715,Sensory Change,9,39
+C0751138,Myofacial Pain,6,39
+C0752255,"Impairment, Light Touch Sensation",4,38
+C0233769,Micropsia,6,37
+C0751354,"Myoclonus, Action",8,32
+C0040416,Tonic Pupil,7,31
+C0239182,Watery diarrhea,7,30
+C0404484,Chronic pelvic pain of female,5,30
+C0746779,nausea chronic,4,30
+C0751187,Periorbital Headache,7,29
+C0154693,"Hemiplegia, Flaccid",7,29
+C0741585,BODY ACHE,6,29
+C5442020,Pain of right knee region,8,28
+C0751192,Vertex Headache,5,27
+C0033778,Pruritus Vulvae,7,26
+C0238741,Upper back pain,5,26
+C0235634,Renal angle tenderness,5,26
+C0564823,Pain in right lower limb,5,25
+C0751188,Post-Dural Puncture Headaches,6,24
+C3890602,Bodily Pain,5,24
+C0751142,"Facial Palsy, Lower Motor Neuron",8,23
+C0039591,Pain in testicle,6,23
+C0234244,Tissue Pain,6,23
+C0234370,Persistent Tremor,6,23
+C0553713,BREAST PAIN FEMALE,5,23
+C1446787,Cramping sensation quality,4,23
+C0393588,"Dystonia, Paroxysmal",4,21
+C1563666,"Dysarthria, Guttural",4,21
+C0032781,Posterior rhinorrhea,4,21
+C0010263,Limb Cramp,4,21
+C0234369,Trembling,5,20
+C0558920,Lump on thigh,9,19
+C0341742,Acute retention of urine,6,19
+C0563275,Right sided chest pain,6,19
+C0239266,Pain in elbow,6,19
+C0239376,Lower extremity pain,6,18
+C0232495,Lower abdominal pain,5,18
+C0751901,"Tic, Vocal",4,18
+C2957106,"Headaches, severe",4,18
+C0239836,Paresthesia of hand,4,17
+C0234362,Synkinesis,4,17
+C0282005,Swelling of scrotum,6,16
+C0231710,Pain in buttock,6,16
+C1397014,Imbalance,4,16
+C0236040,Pain in calf,6,15
+C0239832,Numbness of hand,5,15
+C1291078,Epigastric discomfort,5,15
+C0497481,Pain in penis,3,15
+C0278134,Absence of sensation,4,14
+C0476289,Abdominal wind pain,4,14
+C0234371,Continuous Tremor,4,14
+C0751352,"Myoclonus, Nocturnal",4,14
+C0232288,Chest pain on exertion,5,13
+C0234461,aphasic,7,12
+C0458118,Total body pain syndrome,5,12
+C0001416,Adenitis,4,12
+C0740396,chest burning,3,12
+C0023218,Leg cramps,3,12
+C0522251,Sinus pain,2,12
+C0522365,Severe vertigo,2,12
+C0152029,Congestion of nasal sinus,2,12
+C0542476,Forgetful,6,11
+C0235318,Abdominal fullness,4,11
+C4273557,Functional movement disorder,4,11
+C0240007,Inguinal mass,3,10
+C0751355,Polymyoclonus,3,10
+C0184567,Acute onset pain,3,10
+C0751137,Craniofacial Pain,3,10
+C0392171,Influenza-like symptoms,2,10
+C0009024,Clonus,6,9
+C0239313,exercise induced,3,9
+C0239842,Tremor of hands,3,9
+C0232431,Cold sweat,3,9
+C0277821,Extrapyramidal Rigidity,5,8
+C5396924,Chronic dyspnea,3,8
+C0877197,numb lips,2,8
+C0848332,Spots on skin,2,8
+C0742339,chest heaviness,5,7
+C0574002,Edema of foot (finding),4,7
+C0577659,Pain in axilla,4,7
+C0271188,Visual halos (disorder),4,7
+C5392978,Patellofemoral Pain,3,7
+C0438692,Vaginal discharge symptom,4,6
+C0684219,Myokymia,4,6
+C0564820,Pain in left arm,3,6
+C0001726,Affective Symptoms,2,6
+C0239779,Grimaces,2,6
+C0231655,Scapulalgia,2,6
+C1740831,Chronic chest pain,2,6
+C2114320,preterm contractions,2,6
+C0233187,Braxton Hicks contractions,2,6
+C0564822,Pain in left lower limb,2,6
+C0029166,Oral Manifestations,2,6
+C0238738,Spasm of back muscles,2,6
+C0018520,Halitosis,2,6
+C5442019,Pain of left knee region,4,5
+C2219181,right Wrist pain,3,5
+C2108894,right Wrist pain,3,5
+C0559687,Congestion of throat,3,5
+C0473235,Painless hematuria,3,4
+C0151908,Dry skin,3,4
+C2169796,recurrent Chest Pains,2,4
+C0424072,"Hallucinations, Visual, Formed",2,4
+C1527384,Involuntary Quiver,2,4
+C0423681,Pain in lumbar spine,2,4
+C0751056,Non-epileptic convulsion,2,4
+C0520963,Diffuse pain,2,4
+C0042964,"Vomiting, Anticipatory",2,4
+C0241039,Pain of left shoulder joint,2,4
+C0270795,Monoparesis,2,4
+C0234253,Rest pain,5,3
+C0564821,Pain in right arm,3,2
+C3494360,Prodromal Period,3,2
+C0239649,Numbness of foot,3,2
+C2242996,Has tingling sensation,2,2
+C0750325,"Vomiting, recurrent",2,2
+C0235267,Redness of eye,2,2
+C0562483,Persistent cough,2,2
+C0312422,Blackout - symptom,2,2
+C0751141,"Facial Palsy, Upper Motor Neuron",2,2
+C0424083,"Hallucinations, Dissociative",2,2
+C0236082,Vaginal pain,2,2
+C1148477,"Deafness, Sudden",2,2
+C0235162,Difficulty sleeping,2,2
+C2220048,Pain of bilateral knee joints,2,2
+C0475858,Generalized pruritus,2,2
+C0877378,sacral pain,2,2

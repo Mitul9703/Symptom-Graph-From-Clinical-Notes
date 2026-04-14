@@ -1,0 +1,9 @@
+{
+  "node_input": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_44k_processed_notes/graph/symptom_node_list.csv",
+  "edge_input": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/community_detection/runs/backbone_louvain_jaccard_edge2_alpha0p2/backbone_edge_list.csv",
+  "cluster_input": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/community_detection/runs/backbone_louvain_jaccard_edge2_alpha0p2/node_cluster_assignments.csv",
+  "bridge_input": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/community_detection/bridge_runs/bridge_backbone_alpha0p2/node_bridge_metrics.csv",
+  "embed_neighbor_input": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/node_embeddings/runs/backbone_alpha0p2_embeddings/nearest_neighbors.csv",
+  "row_count": 303,
+  "top_k_neighbors": 5
+}
