@@ -1,0 +1,8 @@
+{
+  "row_count": 382,
+  "top_k_neighbors": 5,
+  "backbone_dir": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_159200_label_curated_refined_analysis/backbone",
+  "community_dir": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_159200_label_curated_refined_analysis/community",
+  "bridge_dir": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_159200_label_curated_refined_analysis/bridge",
+  "embedding_dir": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_159200_label_curated_refined_analysis/embeddings"
+}

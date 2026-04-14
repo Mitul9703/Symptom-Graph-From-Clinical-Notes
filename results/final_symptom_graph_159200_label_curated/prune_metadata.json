@@ -1,0 +1,28 @@
+{
+  "input_dir": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_159200_processed_notes",
+  "min_note_frequency": 0,
+  "extra_excluded_labels": [
+    "Affective Symptoms",
+    "Edema of foot (finding)",
+    "Flare",
+    "Forgetful",
+    "Functional movement disorder",
+    "Grimaces",
+    "Has tingling sensation",
+    "Influenza-like symptoms",
+    "Nasal congestion (finding)",
+    "Oral Manifestations",
+    "Prodromal Period",
+    "Sensory Change",
+    "Total body pain syndrome"
+  ],
+  "excluded_node_count": 13,
+  "original_node_count": 427,
+  "pruned_node_count": 414,
+  "original_edge_count": 13177,
+  "pruned_edge_count": 12992,
+  "original_grouped_notes": 155130,
+  "pruned_grouped_notes": 155127,
+  "original_detailed_rows": 848382,
+  "pruned_detailed_rows": 848006
+}

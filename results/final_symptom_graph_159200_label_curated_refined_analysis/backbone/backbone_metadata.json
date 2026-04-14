@@ -1,0 +1,11 @@
+{
+  "source_edge_input": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_159200_label_curated/graph/symptom_edge_list.csv",
+  "source_node_input": "/Users/mitulkrishna/Documents/SMLProject/SML_implementation/results/final_symptom_graph_159200_label_curated/graph/symptom_node_list.csv",
+  "backbone_weight_column": "jaccard",
+  "cluster_weight_column": "jaccard",
+  "alpha": 0.2,
+  "retained_edges": 2766,
+  "original_edges": 12992,
+  "retained_nodes": 382,
+  "original_nodes": 414
+}

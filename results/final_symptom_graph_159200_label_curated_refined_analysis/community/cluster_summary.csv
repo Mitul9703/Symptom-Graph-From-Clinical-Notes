@@ -1,0 +1,12 @@
+cluster_id,cluster_size,internal_edge_count,internal_raw_weight_sum,internal_jaccard_sum,top_labels
+0,128,958,1907510.0,44.691190145926306,Dyspnea | Pain | Chest Pain | Abdominal Pain | Constipation | Dizziness | Fever | Headache | Vertigo | Nausea
+1,116,534,57224.0,9.406864413754175,Numbness | Seizures | Asthenia | Tremor | Lethargy | Asterixis | Flushing | Weakness | Restlessness | Muscle Rigidity
+2,112,298,10425.0,3.1973561463723756,Spasm | Muscle Cramp | Neck Pain | Flank Pain | Shoulder Pain | Radiating pain | Hoarseness | chest pain radiating to back | chest pain radiating to neck | Pelvic Pain
+3,8,10,209.0,1.1275955796866683,Mastodynia | Cancer Pain | Hip joint pain | Hip pain | Sore to touch | Pain in right hip joint | Rib pain | BREAST PAIN FEMALE
+4,6,4,379.0,0.49497997455685455,"Polyuria | Polydipsia | Hallucinations, Olfactory | Hallucinations, Gustatory | Metatarsalgia | Micropsia"
+5,2,1,91.0,0.91,Anal pain | Rectal pain
+6,2,1,10.0,1.0,Chest wall pain | Musculoskeletal chest pain
+7,2,1,7.0,0.7777777777777778,BODY ACHE | Bodily Pain
+8,2,1,3.0,1.0,right Wrist pain | right Wrist pain
+9,2,1,3.0,1.0,Braxton Hicks contractions | preterm contractions
+10,2,1,2.0,0.08,Waxy flexibility | Extrapyramidal Rigidity
